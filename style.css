@@ -1,0 +1,26 @@
+body{
+    font-family:Arial;
+    margin:0;
+    background:Black;
+}
+header{
+    font-family:Arial;
+    margin:0;
+    background:white;
+    color:black;
+    text-align: center;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    margin: 10px;
+}
+section{
+    background-color: aqua;
+    margin:10px;
+}
+footer{
+    background-color: antiquewhite;
+    color:azure;
+    text-align: center;
+}
